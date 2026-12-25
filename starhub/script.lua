@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://star-scripts.com/api/visual/starhub"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zovlanee/starscript/refs/heads/main/starhub/script.lua"))()
